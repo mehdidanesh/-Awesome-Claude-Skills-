@@ -463,6 +463,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 ### Community Resources
 
+- [Agent Skills Hub](https://agentskillshub.top) - Security-graded directory of 276,000+ Claude Skills and MCP servers indexed from GitHub every 8 hours (138,000+ graded against 43 published rules, 358 live test runs, MIT: [zhuyansen/agent-skills-hub](https://github.com/zhuyansen/agent-skills-hub))
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Official example skills
 - [Claude Community](https://community.anthropic.com) - Discuss skills with other users
 - [Skills Marketplace](https://claude.ai/marketplace) - Discover and share skills
